@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+
+# Model weights (very large files, do not commit)
+*.safetensors
+*.ckpt
+*.pt
+
+# Generated outputs
+output/
+outputs/
+assets/demo/*.mp4
+assets/demo/*.gif
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
